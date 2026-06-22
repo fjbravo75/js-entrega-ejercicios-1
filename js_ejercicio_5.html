@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 5 - Calculadora sencilla</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Ejercicio 5</h1>
+      <p>Calculadora sencilla</p>
+    </header>
+
+    <main class="page">
+      <a class="back-link" href="index.html">Volver al indice</a>
+      <section class="exercise-panel">
+        <h2>Calculadora sencilla</h2>
+        <p>Introduce dos numeros y elige la operacion que quieres realizar.</p>
+        <div class="form-row">
+          <div class="field">
+            <label for="first-number">Primer numero</label>
+            <input id="first-number" type="number" step="any">
+          </div>
+          <div class="field">
+            <label for="second-number">Segundo numero</label>
+            <input id="second-number" type="number" step="any">
+          </div>
+        </div>
+        <div class="button-row">
+          <button class="operation" data-operation="sum" type="button">Sumar</button>
+          <button class="operation" data-operation="subtract" type="button">Restar</button>
+          <button class="operation" data-operation="multiply" type="button">Multiplicar</button>
+          <button class="operation" data-operation="divide" type="button">Dividir</button>
+        </div>
+        <p class="result" id="calculator-result">Resultado: pendiente</p>
+      </section>
+    </main>
+
+    <script src="js_ejercicio5.js"></script>
+  </body>
+</html>

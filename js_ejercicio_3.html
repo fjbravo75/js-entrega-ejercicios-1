@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 3 - Lista dinamica</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Ejercicio 3</h1>
+      <p>Lista dinamica</p>
+    </header>
+
+    <main class="page">
+      <a class="back-link" href="index.html">Volver al indice</a>
+      <section class="exercise-panel">
+        <h2>Lista dinamica</h2>
+        <p>Escribe un elemento, agregalo a la lista y borralo cuando quieras.</p>
+        <div class="form-row">
+          <div class="field">
+            <label for="new-item">Nuevo elemento</label>
+            <input id="new-item" type="text" placeholder="Ejemplo: repasar eventos">
+          </div>
+          <button id="add-item" type="button">Agregar</button>
+        </div>
+        <p class="message" id="list-message">La lista esta vacia.</p>
+        <ul class="item-list" id="dynamic-list"></ul>
+      </section>
+    </main>
+
+    <script src="js_ejercicio3.js"></script>
+  </body>
+</html>

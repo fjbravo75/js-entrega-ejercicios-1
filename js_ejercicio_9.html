@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 9 - Tareas con localStorage</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Ejercicio 9</h1>
+      <p>Lista de tareas con localStorage</p>
+    </header>
+
+    <main class="page">
+      <a class="back-link" href="index.html">Volver al indice</a>
+      <section class="exercise-panel">
+        <h2>Lista de tareas con localStorage</h2>
+        <p>Agrega tareas, marcalas como completadas y conserva los datos al recargar la pagina.</p>
+        <div class="form-row">
+          <div class="field">
+            <label for="todo-text">Nueva tarea</label>
+            <input id="todo-text" type="text" placeholder="Ejemplo: practicar localStorage">
+          </div>
+          <button id="add-todo" type="button">Agregar tarea</button>
+        </div>
+        <ul class="item-list" id="todo-list"></ul>
+        <p class="message" id="todo-message">No hay tareas guardadas.</p>
+        <div class="button-row">
+          <button id="clear-completed" class="secondary" type="button">Limpiar completadas</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="js_ejercicio9.js"></script>
+  </body>
+</html>
